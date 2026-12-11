@@ -4,7 +4,7 @@
 
 Sabe quando você abre um site só pra contar palavras, outro pra mexer num PDF e um terceiro pra redimensionar uma imagem? A Caixota nasceu pra juntar essas coisas num lugar só. E, já que sobrou espaço na caixa, coloquei uns jogos também.
 
-A Caixota é uma extensão gratuita para Chrome, Brave e outros navegadores baseados em Chromium. Muita coisa roda no próprio navegador, inclusive sem internet.
+A Caixota é uma extensão gratuita para Chrome, Brave e outros navegadores baseados em Chromium **(AGORA COM SUPORTE A FIREFOX)**. Muita coisa roda no próprio navegador, inclusive sem internet.
 
 **[⬇️ Baixar Caixota](https://github.com/eliasborgesdev/Caixota/releases/latest)** · **[Como instalar](INSTALL.md)** · **[Como criar um módulo](docs/MODULOS.md)**
 
